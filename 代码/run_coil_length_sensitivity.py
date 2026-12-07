@@ -491,7 +491,7 @@ for xc in OFFSETS:
                              ha="center", fontsize=8, color=COLORS[xc])
 axes[0].set_xlabel(r"Coil length $\ell=L/a$")
 axes[0].set_ylabel(r"Optimal amplitude $A_{\rm opt}/a$")
-axes[0].set_title("Continuous optimum after global scan, refinement and small-amplitude-limit comparison")
+axes[0].set_title("Optimal amplitude with small-amplitude-limit comparison")
 axes[0].set_ylim(bottom=-0.03)
 axes[0].legend()
 axes[1].set_xlabel(r"Coil length $\ell=L/a$")
