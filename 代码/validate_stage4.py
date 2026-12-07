@@ -49,7 +49,7 @@ PRODUCER = "run_coil_length_sensitivity.py"
 NEW_FILES = [
     "线圈长度敏感性.csv",
     "线圈长度敏感性摘要.json",
-    "12_线圈长度对耦合与地板的影响.png",
+    "12_线圈长度对耦合与小振幅极限.png",
     "13_线圈长度对最优振幅的影响.png",
 ]
 VALIDATOR_JSON = "阶段4独立复验.json"

@@ -453,7 +453,7 @@ summary["stage3_regression"] = {"grid": regression,
                                  "central_amplitude_relative_difference": central_amplitude_relative,
                                  "central_peak_relative_difference": central_peak_relative}
 
-# 5. Figure 12: instantaneous coupling and small-amplitude floor.
+# 5. Figure 12: instantaneous coupling and the small-amplitude limit.
 fig, axes = plt.subplots(1, 2, figsize=(12.8, 4.8))
 u_grid = np.linspace(-2.5, 2.5, 1201)
 for ell in LENGTHS:
@@ -468,11 +468,11 @@ for xc in OFFSETS[1:]:
     axes[1].plot(LENGTHS, values, "o-", color=COLORS[xc], lw=1.8, label=rf"$x_c={xc:g}$")
 axes[1].axhline(0.0, color="k", lw=0.8)
 axes[1].set_xlabel(r"Coil length $\ell=L/a$")
-axes[1].set_ylabel(r"Small-amplitude floor $\overline{g_\ell^2}(0;x_c)$")
-axes[1].set_title("Offset-dependent terminal damping floor")
+axes[1].set_ylabel(r"Small-amplitude limit $\overline{g_\ell^2}(0;x_c)$")
+axes[1].set_title("Offset-dependent small-amplitude coupling limit")
 axes[1].legend()
 fig.tight_layout()
-fig.savefig(OUT / "12_线圈长度对耦合与地板的影响.png")
+fig.savefig(OUT / "12_线圈长度对耦合与小振幅极限.png")
 plt.close(fig)
 
 # 6. Figure 13: continuous optima with explicit zero-amplitude classifications.
@@ -491,7 +491,7 @@ for xc in OFFSETS:
                              ha="center", fontsize=8, color=COLORS[xc])
 axes[0].set_xlabel(r"Coil length $\ell=L/a$")
 axes[0].set_ylabel(r"Optimal amplitude $A_{\rm opt}/a$")
-axes[0].set_title("Continuous optimum after global scan, refinement and floor comparison")
+axes[0].set_title("Continuous optimum after global scan, refinement and small-amplitude-limit comparison")
 axes[0].set_ylim(bottom=-0.03)
 axes[0].legend()
 axes[1].set_xlabel(r"Coil length $\ell=L/a$")
@@ -506,11 +506,11 @@ summary["reproduction"] = {
     "python": "3.13.18 (MSC v.1944 64-bit)",
     "numpy": np.__version__, "scipy": scipy.__version__, "matplotlib": matplotlib.__version__,
     "cycle_quadrature": "fixed 256-point Gauss-Legendre; 512-point and adaptive-quad cross-checks",
-    "optimizer": "400-point log scan + bounded refine + separate A->0 floor candidate",
+    "optimizer": "400-point log scan + bounded refine + separate A->0 limit candidate",
 }
 summary["files"] = [
     "数值结果/线圈长度敏感性.csv", "数值结果/线圈长度敏感性摘要.json",
-    "数值结果/12_线圈长度对耦合与地板的影响.png", "数值结果/13_线圈长度对最优振幅的影响.png",
+    "数值结果/12_线圈长度对耦合与小振幅极限.png", "数值结果/13_线圈长度对最优振幅的影响.png",
 ]
 (OUT / "线圈长度敏感性摘要.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
 

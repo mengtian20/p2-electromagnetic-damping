@@ -1602,12 +1602,12 @@
     "scipy": "1.18.1",
     "matplotlib": "3.11.2",
     "cycle_quadrature": "fixed 256-point Gauss-Legendre; 512-point and adaptive-quad cross-checks",
-    "optimizer": "400-point log scan + bounded refine + separate A->0 floor candidate"
+    "optimizer": "400-point log scan + bounded refine + separate A->0 limit candidate"
   },
   "files": [
     "数值结果/线圈长度敏感性.csv",
     "数值结果/线圈长度敏感性摘要.json",
-    "数值结果/12_线圈长度对耦合与地板的影响.png",
+    "数值结果/12_线圈长度对耦合与小振幅极限.png",
     "数值结果/13_线圈长度对最优振幅的影响.png"
   ]
 }
