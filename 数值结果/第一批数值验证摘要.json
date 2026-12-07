@@ -1,0 +1,34 @@
+{
+  "model": "single-loop point-dipole, negligible self-inductance",
+  "flux_derivative_max_scaled_error": 6.104762618020909e-11,
+  "linear_limit_max_absolute_error": 9.818534874028728e-16,
+  "centred_small_amplitude_coefficient_ratios": [
+    0.999999974999999,
+    0.9999999000000059,
+    0.9999996000001187
+  ],
+  "centred_optimal_amplitude_over_radius": 0.943197759965525,
+  "centred_optimal_g_eff_squared": 0.11529453117484201,
+  "decay_valid_peak_count": 96,
+  "averaged_envelope_max_relative_error": 0.001327165741855092,
+  "algebraic_envelope_max_relative_error": 0.106318076961993,
+  "algebraic_envelope_rms_relative_error": 0.09063958582725304,
+  "max_relative_energy_residual": 3.397282455352979e-14,
+  "tolerance_comparison_max_absolute_difference": 0.0,
+  "small_amplitude_case": {
+    "u0": 0.05,
+    "zeta_em": 0.5,
+    "tau_max": 1000.0,
+    "averaged_max_relative_error": 0.005054404129123974,
+    "algebraic_max_relative_error": 0.004854920879651505
+  },
+  "parameters": {
+    "u0": 0.5,
+    "zeta_em": 0.05,
+    "zeta0": 0.0,
+    "coil_offset": 0.0,
+    "tau_max": 600.0,
+    "rtol": 1e-10,
+    "atol": 1e-12
+  }
+}

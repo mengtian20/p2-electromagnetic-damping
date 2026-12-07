@@ -1,0 +1,560 @@
+{
+  "model": "single-loop point-dipole, negligible self-inductance",
+  "task": "01 position-amplitude scan",
+  "grid": {
+    "offsets": [
+      0.0,
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.5,
+      2.0,
+      3.0
+    ],
+    "amplitude_count": 61,
+    "amplitude_min": 0.01,
+    "amplitude_max": 3.0,
+    "amplitude_spacing": "log-uniform",
+    "quadrature_order_used": 256,
+    "points": 549,
+    "nan_count": 0,
+    "min_value": 5.6235940136288066e-05,
+    "all_non_negative": true
+  },
+  "quadrature_order_check": {
+    "compared_128_vs_512": "all 9 x 61 = 549 grid points",
+    "max_relative_difference_128_vs_512": 2.926599632943993e-09,
+    "max_relative_difference_256_vs_512": 5.255953538553663e-15,
+    "threshold": 1e-08,
+    "passed": true
+  },
+  "optima": [
+    {
+      "coil_offset": 0.0,
+      "optimal_amplitude": 0.9431977597049336,
+      "optimal_g_eff_squared": 0.11529453117484201,
+      "is_boundary_maximum": false,
+      "zero_amplitude_limit": 0.0,
+      "best_grid_amplitude": 0.9587315155141833,
+      "best_grid_value": 0.11526924648628716,
+      "optimum_inside_scan_window": true,
+      "instantaneous_peak_offset": false
+    },
+    {
+      "coil_offset": 0.1,
+      "optimal_amplitude": 0.946320055845134,
+      "optimal_g_eff_squared": 0.11423824911699643,
+      "is_boundary_maximum": false,
+      "zero_amplitude_limit": 0.021407977971151855,
+      "best_grid_amplitude": 0.9587315155141833,
+      "best_grid_value": 0.11422309701616182,
+      "optimum_inside_scan_window": true,
+      "instantaneous_peak_offset": false
+    },
+    {
+      "coil_offset": 0.25,
+      "optimal_amplitude": 0.9570713670104708,
+      "optimal_g_eff_squared": 0.10908204796467953,
+      "is_boundary_maximum": false,
+      "zero_amplitude_limit": 0.1038527119280322,
+      "best_grid_amplitude": 0.9587315155141833,
+      "best_grid_value": 0.10908186844782422,
+      "optimum_inside_scan_window": true,
+      "instantaneous_peak_offset": false
+    },
+    {
+      "coil_offset": 0.5,
+      "optimal_amplitude": 0.0,
+      "optimal_g_eff_squared": 0.18431999999999998,
+      "is_boundary_maximum": true,
+      "zero_amplitude_limit": 0.18431999999999998,
+      "best_grid_amplitude": 0.01,
+      "best_grid_value": 0.18429051157245108,
+      "optimum_inside_scan_window": true,
+      "instantaneous_peak_offset": true
+    },
+    {
+      "coil_offset": 0.75,
+      "optimal_amplitude": 0.0,
+      "optimal_g_eff_squared": 0.13589544960000002,
+      "is_boundary_maximum": true,
+      "zero_amplitude_limit": 0.13589544960000002,
+      "best_grid_amplitude": 0.01,
+      "best_grid_value": 0.1358940948390811,
+      "optimum_inside_scan_window": true,
+      "instantaneous_peak_offset": false
+    },
+    {
+      "coil_offset": 1.0,
+      "optimal_amplitude": 0.6907401614129202,
+      "optimal_g_eff_squared": 0.08492756757856731,
+      "is_boundary_maximum": false,
+      "zero_amplitude_limit": 0.07031249999999999,
+      "best_grid_amplitude": 0.7208434242404269,
+      "best_grid_value": 0.08483245845837857,
+      "optimum_inside_scan_window": true,
+      "instantaneous_peak_offset": false
+    },
+    {
+      "coil_offset": 1.5,
+      "optimal_amplitude": 2.5824527747432824,
+      "optimal_g_eff_squared": 0.04883024182766968,
+      "is_boundary_maximum": false,
+      "zero_amplitude_limit": 0.013962019213936163,
+      "best_grid_amplitude": 2.4805646263516743,
+      "best_grid_value": 0.04869924854374055,
+      "optimum_inside_scan_window": true,
+      "instantaneous_peak_offset": false
+    },
+    {
+      "coil_offset": 2.0,
+      "optimal_amplitude": 3.2748063711926068,
+      "optimal_g_eff_squared": 0.03894053277412649,
+      "is_boundary_maximum": false,
+      "zero_amplitude_limit": 0.0028799999999999997,
+      "best_grid_amplitude": 3.0,
+      "best_grid_value": 0.038285711952599326,
+      "optimum_inside_scan_window": false,
+      "instantaneous_peak_offset": false
+    },
+    {
+      "coil_offset": 3.0,
+      "optimal_amplitude": 4.625523785723799,
+      "optimal_g_eff_squared": 0.02752525495408096,
+      "is_boundary_maximum": false,
+      "zero_amplitude_limit": 0.00020249999999999996,
+      "best_grid_amplitude": 3.0,
+      "best_grid_value": 0.017737240751510026,
+      "optimum_inside_scan_window": false,
+      "instantaneous_peak_offset": false
+    }
+  ],
+  "x_c_0p5_zero_amplitude_limit": {
+    "numerical": 0.18431999999999998,
+    "exact": 0.18432,
+    "relative_difference": 1.5058363506743117e-16,
+    "threshold": 1e-08,
+    "note": "this is g_eff^2(A->0), not the centred 9A^2/16 law"
+  },
+  "full_integration": {
+    "worst_relative_energy_residual": 2.521242474055422e-12,
+    "energy_threshold": 1e-09,
+    "integrator": "DOP853, rtol=1e-11, atol=1e-13, max_step=0.1",
+    "augmented_states": "cumulative background and Joule losses integrated alongside (x, v)"
+  },
+  "envelope_comparison": {
+    "runs_with_comparison": 8,
+    "requirement": ">= 6",
+    "worst_averaged_envelope_max_relative_error": 0.0004273950144201091,
+    "per_run_reported": true,
+    "note": "errors are listed per run; no single average hides an outlier"
+  },
+  "small_amplitude_benchmark": {
+    "coil_offset": 0.0,
+    "u0": 0.05,
+    "zeta_em": 0.5,
+    "tau_max": 1000.0,
+    "algebraic_max_relative_error": 0.0011244074166460048,
+    "threshold": 0.01
+  },
+  "slow_flow_validity_probe": {
+    "question": "how far does the cycle-averaged envelope stay trustworthy as zeta_em grows?",
+    "rows": [
+      {
+        "coil_offset": 0.0,
+        "initial_amplitude": 0.5,
+        "zeta_em": 0.05,
+        "tau_max": 900.0,
+        "peaks_used": 144,
+        "averaged_envelope_max_relative_error": 0.00032539421608120356,
+        "max_relative_energy_residual": 2.778888230636767e-13
+      },
+      {
+        "coil_offset": 0.0,
+        "initial_amplitude": 0.5,
+        "zeta_em": 0.2,
+        "tau_max": 400.0,
+        "peaks_used": 64,
+        "averaged_envelope_max_relative_error": 0.0005793544829302928,
+        "max_relative_energy_residual": 5.895284260759581e-13
+      },
+      {
+        "coil_offset": 0.0,
+        "initial_amplitude": 0.5,
+        "zeta_em": 0.5,
+        "tau_max": 200.0,
+        "peaks_used": 32,
+        "averaged_envelope_max_relative_error": 0.0004232730380091582,
+        "max_relative_energy_residual": 1.1515233211412124e-12
+      }
+    ],
+    "observed": "for x_c=0, A_0=0.5 the envelope error stays at the 3e-4 to 6e-4 level over zeta_em = 0.05, 0.2, 0.5, i.e. it does not degrade over this range",
+    "first_error": 0.00032539421608120356,
+    "last_error": 0.0004232730380091582,
+    "trend": "flat",
+    "caveat": "a flat trend here must NOT be read as 'the slow-flow model is valid for all amplitudes and offsets': the tested window is one offset and one amplitude, and the true limitation of the averaged model is the A-dependence of g_eff^2, not zeta_em alone (compare the 10.6% algebraic error of the small-amplitude law)"
+  },
+  "files": [
+    "数值结果/05_位置振幅等效阻尼图.png",
+    "数值结果/06_不同位置最佳振幅.png",
+    "数值结果/07_代表构型衰减对照.png",
+    "数值结果/位置振幅扫描.csv",
+    "数值结果/位置振幅扫描摘要.json"
+  ],
+  "representative_runs": [
+    {
+      "coil_offset": 0.0,
+      "initial_amplitude": 0.05,
+      "zeta_em": 0.05,
+      "zeta0": 0.0,
+      "tau_max": 1500.0,
+      "purpose": "slow decay at zeta_em=0.05: envelope consistency only, not decay class",
+      "peak_count_total": 239,
+      "peak_count_used": 239,
+      "amplitude_floor_fraction": 0.05,
+      "comparison_tau_range": [
+        0.0,
+        1495.4
+      ],
+      "averaged_envelope_max_relative_error": 0.0003081723069474221,
+      "algebraic_envelope_max_relative_error": 0.0004894563711818054,
+      "max_relative_energy_residual": 1.9723805921856292e-13,
+      "final_amplitude": -0.005019292177950326,
+      "decay_fraction": 0.8996141564409935,
+      "decay_classification": {
+        "used_for_decay_classification": true,
+        "exponential_fit": {
+          "slope_per_tau": -6.341103623385258e-05,
+          "r_squared": 0.9993833332534158,
+          "points": 239,
+          "tau_window": [
+            0.0,
+            1495.4
+          ]
+        },
+        "algebraic_fit": {
+          "slope_of_inverse_square": 0.05594168527546986,
+          "r_squared": 0.9999887962002841,
+          "points": 239,
+          "tau_window": [
+            0.0,
+            1495.4
+          ]
+        },
+        "class": "algebraic-like",
+        "r_squared_margin": 0.0006054629468683626
+      }
+    },
+    {
+      "coil_offset": 0.0,
+      "initial_amplitude": 0.2,
+      "zeta_em": 0.05,
+      "zeta0": 0.0,
+      "tau_max": 1500.0,
+      "purpose": "centred, moderate decay",
+      "peak_count_total": 239,
+      "peak_count_used": 239,
+      "amplitude_floor_fraction": 0.05,
+      "comparison_tau_range": [
+        0.0,
+        1495.4
+      ],
+      "averaged_envelope_max_relative_error": 0.00032693435549163393,
+      "algebraic_envelope_max_relative_error": 0.018176189100801297,
+      "max_relative_energy_residual": 8.361367154208209e-14,
+      "final_amplitude": -0.010962600505830413,
+      "decay_fraction": 0.9451869974708479,
+      "decay_classification": {
+        "used_for_decay_classification": true,
+        "exponential_fit": {
+          "slope_per_tau": -0.00045406828327889694,
+          "r_squared": 0.9704132425895478,
+          "points": 239,
+          "tau_window": [
+            0.0,
+            1495.4
+          ]
+        },
+        "algebraic_fit": {
+          "slope_of_inverse_square": 0.053964402609182956,
+          "r_squared": 0.9999432691540046,
+          "points": 239,
+          "tau_window": [
+            0.0,
+            1495.4
+          ]
+        },
+        "class": "algebraic-like",
+        "r_squared_margin": 0.0295300265644568
+      }
+    },
+    {
+      "coil_offset": 0.0,
+      "initial_amplitude": 0.5,
+      "zeta_em": 0.05,
+      "zeta0": 0.0,
+      "tau_max": 900.0,
+      "purpose": "matches the stage-0 baseline centred run",
+      "peak_count_total": 144,
+      "peak_count_used": 144,
+      "amplitude_floor_fraction": 0.05,
+      "comparison_tau_range": [
+        0.0,
+        898.5
+      ],
+      "averaged_envelope_max_relative_error": 0.00032539421608120356,
+      "algebraic_envelope_max_relative_error": 0.1063826660640741,
+      "max_relative_energy_residual": 2.778888230636767e-13,
+      "final_amplitude": 0.01092255010194489,
+      "decay_fraction": 0.9781548997961103,
+      "decay_classification": {
+        "used_for_decay_classification": true,
+        "exponential_fit": {
+          "slope_per_tau": -0.0012287658143965048,
+          "r_squared": 0.9342479217867684,
+          "points": 144,
+          "tau_window": [
+            0.0,
+            898.5
+          ]
+        },
+        "algebraic_fit": {
+          "slope_of_inverse_square": 0.04986635202221642,
+          "r_squared": 0.9987140055072211,
+          "points": 144,
+          "tau_window": [
+            0.0,
+            898.5
+          ]
+        },
+        "class": "algebraic-like",
+        "r_squared_margin": 0.0644660837204527
+      }
+    },
+    {
+      "coil_offset": 0.0,
+      "initial_amplitude": 0.943197759965525,
+      "zeta_em": 0.05,
+      "zeta0": 0.0,
+      "tau_max": 900.0,
+      "purpose": "amplitude of maximum cycle-averaged damping",
+      "peak_count_total": 144,
+      "peak_count_used": 144,
+      "amplitude_floor_fraction": 0.05,
+      "comparison_tau_range": [
+        0.0,
+        898.5
+      ],
+      "averaged_envelope_max_relative_error": 0.0003200290205475097,
+      "algebraic_envelope_max_relative_error": 0.30849884064715566,
+      "max_relative_energy_residual": 1.0514160880712413e-12,
+      "final_amplitude": 0.012206137334113703,
+      "decay_fraction": 0.9870587719222744,
+      "decay_classification": {
+        "used_for_decay_classification": true,
+        "exponential_fit": {
+          "slope_per_tau": -0.002289169490974133,
+          "r_squared": 0.9273007823286786,
+          "points": 103,
+          "tau_window": [
+            0.0,
+            640.9000000000001
+          ]
+        },
+        "algebraic_fit": {
+          "slope_of_inverse_square": 0.043598188491000535,
+          "r_squared": 0.9912897511485012,
+          "points": 103,
+          "tau_window": [
+            0.0,
+            640.9000000000001
+          ]
+        },
+        "class": "algebraic-like",
+        "r_squared_margin": 0.06398896881982252
+      }
+    },
+    {
+      "coil_offset": 0.25,
+      "initial_amplitude": 0.5,
+      "zeta_em": 0.05,
+      "zeta0": 0.0,
+      "tau_max": 900.0,
+      "purpose": "general offset",
+      "peak_count_total": 144,
+      "peak_count_used": 94,
+      "amplitude_floor_fraction": 0.05,
+      "comparison_tau_range": [
+        0.0,
+        584.35
+      ],
+      "averaged_envelope_max_relative_error": 0.00026653065418035763,
+      "algebraic_envelope_max_relative_error": 5.392345766668161,
+      "max_relative_energy_residual": 2.540190280342358e-13,
+      "final_amplitude": 0.0004079789005602557,
+      "decay_fraction": 0.9991840421988795,
+      "decay_classification": {
+        "used_for_decay_classification": true,
+        "exponential_fit": {
+          "slope_per_tau": -0.00498782417861555,
+          "r_squared": 0.9999167740030775,
+          "points": 52,
+          "tau_window": [
+            0.0,
+            320.45000000000005
+          ]
+        },
+        "algebraic_fit": {
+          "slope_of_inverse_square": 0.2535307832596493,
+          "r_squared": 0.8517546482780638,
+          "points": 52,
+          "tau_window": [
+            0.0,
+            320.45000000000005
+          ]
+        },
+        "class": "exponential-like",
+        "r_squared_margin": -0.14816212572501375
+      }
+    },
+    {
+      "coil_offset": 0.5,
+      "initial_amplitude": 0.5,
+      "zeta_em": 0.05,
+      "zeta0": 0.0,
+      "tau_max": 900.0,
+      "purpose": "equilibrium on the instantaneous damping peak",
+      "peak_count_total": 144,
+      "peak_count_used": 56,
+      "amplitude_floor_fraction": 0.05,
+      "comparison_tau_range": [
+        0.0,
+        345.6
+      ],
+      "averaged_envelope_max_relative_error": 0.00023801021505141017,
+      "algebraic_envelope_max_relative_error": 7.098066530188,
+      "max_relative_energy_residual": 1.766364832178624e-13,
+      "final_amplitude": 1.6170546043493383e-05,
+      "decay_fraction": 0.9999676589079131,
+      "decay_classification": {
+        "used_for_decay_classification": true,
+        "exponential_fit": {
+          "slope_per_tau": -0.00826170763193938,
+          "r_squared": 0.9982545030580462,
+          "points": 32,
+          "tau_window": [
+            0.0,
+            194.8
+          ]
+        },
+        "algebraic_fit": {
+          "slope_of_inverse_square": 0.40574798135245854,
+          "r_squared": 0.8288700280467798,
+          "points": 32,
+          "tau_window": [
+            0.0,
+            194.8
+          ]
+        },
+        "class": "exponential-like",
+        "r_squared_margin": -0.1693844750112664
+      }
+    },
+    {
+      "coil_offset": 1.0,
+      "initial_amplitude": 0.5,
+      "zeta_em": 0.05,
+      "zeta0": 0.0,
+      "tau_max": 1500.0,
+      "purpose": "offset one coil radius",
+      "peak_count_total": 239,
+      "peak_count_used": 132,
+      "amplitude_floor_fraction": 0.05,
+      "comparison_tau_range": [
+        0.0,
+        823.1
+      ],
+      "averaged_envelope_max_relative_error": 0.0004227625712970915,
+      "algebraic_envelope_max_relative_error": 4.562473381767529,
+      "max_relative_energy_residual": 5.040412531798211e-14,
+      "final_amplitude": -0.00030081819640481684,
+      "decay_fraction": 0.9993983636071904,
+      "decay_classification": {
+        "used_for_decay_classification": true,
+        "exponential_fit": {
+          "slope_per_tau": -0.003688590067876772,
+          "r_squared": 0.9996916807181022,
+          "points": 70,
+          "tau_window": [
+            0.0,
+            433.55
+          ]
+        },
+        "algebraic_fit": {
+          "slope_of_inverse_square": 0.19406889791451956,
+          "r_squared": 0.869596554896346,
+          "points": 70,
+          "tau_window": [
+            0.0,
+            433.55
+          ]
+        },
+        "class": "exponential-like",
+        "r_squared_margin": -0.1300951258217562
+      }
+    },
+    {
+      "coil_offset": 1.0,
+      "initial_amplitude": 1.5,
+      "zeta_em": 0.05,
+      "zeta0": 0.0,
+      "tau_max": 1500.0,
+      "purpose": "large amplitude at x_c=1",
+      "peak_count_total": 239,
+      "peak_count_used": 128,
+      "amplitude_floor_fraction": 0.05,
+      "comparison_tau_range": [
+        0.0,
+        797.95
+      ],
+      "averaged_envelope_max_relative_error": 0.0004273950144201091,
+      "algebraic_envelope_max_relative_error": 0.9472460877669024,
+      "max_relative_energy_residual": 2.521242474055422e-12,
+      "final_amplitude": -0.0008205017907305306,
+      "decay_fraction": 0.9994529988061797,
+      "decay_classification": {
+        "used_for_decay_classification": true,
+        "exponential_fit": {
+          "slope_per_tau": -0.003959492975645734,
+          "r_squared": 0.9988292909081795,
+          "points": 67,
+          "tau_window": [
+            0.0,
+            414.70000000000005
+          ]
+        },
+        "algebraic_fit": {
+          "slope_of_inverse_square": 0.021926846587411154,
+          "r_squared": 0.8507520691428534,
+          "points": 67,
+          "tau_window": [
+            0.0,
+            414.70000000000005
+          ]
+        },
+        "class": "exponential-like",
+        "r_squared_margin": -0.14807722176532612
+      }
+    }
+  ],
+  "reproduction": {
+    "python": "3.13.18 (MSC v.1944 64-bit)",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "quadrature_order": 256,
+    "deterministic": "no random sampling anywhere in this script"
+  }
+}
